@@ -1,0 +1,43 @@
+{
+  "company": "<Company or Project Name>",
+  "rule_1_valuation_vs_cost": {
+    "revenue_usd_m": 10.0,
+    "ebitda_margin_pct": 25.0,
+    "defensible_ev_rev_multiple": 3.0,
+    "round_valuation_usd_m": 25.0,
+    "actual_headcount": 20,
+    "target_rev_per_head_usd_k": 350.0
+  },
+  "rule_2_owned_vs_rented": {
+    "owned_traffic_pct": 55.0,
+    "rented_traffic_pct": 45.0,
+    "owned_floor_pct": 40.0,
+    "prev_owned_pct": 50.0
+  },
+  "rule_3_fixed_cost_cap": {
+    "annual_revenue_usd_m": 10.0,
+    "fixed_cost_usd_m": 3.5,
+    "fixed_cost_cap_pct": 40.0
+  },
+  "rule_4_non_core_assets": [
+    {
+      "name": "<Side Project or Acquisition>",
+      "sell_condition": "<Time limit / contribution-margin floor / fit test>",
+      "decision_owner": "<Named Owner>"
+    }
+  ],
+  "rule_5_cash_that_lands": {
+    "headline_deal_usd_m": 10.0,
+    "pessimistic_redemption_pct": 50.0,
+    "pessimistic_net_cash_usd_m": 5.0,
+    "annual_debt_service_usd_m": 0.5,
+    "min_survival_cash_usd_m": 2.0
+  },
+  "rule_6_product_lines": [
+    {
+      "name": "<Core Product>",
+      "who_pays": "<Direct customer payment>",
+      "self_sustaining": true
+    }
+  ]
+}
